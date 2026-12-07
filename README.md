@@ -13,6 +13,17 @@ The bundled synthetic logs make an account change appear to happen before a logi
 
 Against the known order in the fixture, the number of incorrect or tied incident pairs drops from **1 to 0**. The source evidence for the account change still shows **10:01**.
 
+## Timeline screenshots
+
+### Original timestamps
+
+![Original timeline showing the account change before the login](docs/original.webp)
+
+### Adjusted timestamps
+
+![Adjusted timeline showing the login at 10:02 UTC before the account change at 10:04 UTC](docs/adjusted.webp)
+
+
 ## Run locally
 
 Requires Python 3.11 or later. Open this folder in PowerShell and run:
