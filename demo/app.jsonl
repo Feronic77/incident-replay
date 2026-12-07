@@ -1,0 +1,5 @@
+{"timestamp":"2026-12-07T09:52:01+00:00","event":"Calibration request handled","request_id":"req-01"}
+{"timestamp":"2026-12-07T09:53:00+00:00","event":"Calibration request handled","request_id":"req-02"}
+{"timestamp":"2026-12-07T09:53:58+00:00","event":"Calibration request handled","request_id":"req-03"}
+{"timestamp":"2026-12-07T10:01:00+00:00","event":"Account settings changed","known_order":2}
+
